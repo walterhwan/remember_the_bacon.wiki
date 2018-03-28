@@ -1,4 +1,5 @@
-Welcome to Remember the Bacon wiki!
+## Welcome to Remember the Bacon wiki!
+
 [Remember the Bacon live!]()
 
 * [MVP List]()
