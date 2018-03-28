@@ -20,8 +20,8 @@
 
 + App
   + NavBar
-  + List Index
-  + Task Index
-  + Task Show
+  + listsContainer + listsIndex
+  + tasksContainer + tasksIndex
+  + taskContainer + taskShow
 
 [[/images/main_page.jpg|landing page]]
