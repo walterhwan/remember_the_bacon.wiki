@@ -1,4 +1,4 @@
-Landing Page
+# Landing Page
 ---
 + App
   + NavBar
@@ -7,7 +7,8 @@ Landing Page
 
 [[/images/landing_page.jpg|landing page]]
 
-Session Form
+# Session Form
+---
 
 + App
   + Splash(LeftSection)
@@ -16,7 +17,8 @@ Session Form
 
 [[/images/session_form.jpg|landing page]]
 
-Main Page
+# Main Page
+---
 
 + App
   + NavBar
