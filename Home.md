@@ -2,7 +2,7 @@
 
 [Remember the Bacon live!]()
 
-* [MVP List]()
+* [MVP List](https://github.com/walterhwan/remember_the_bacon/wiki/MVP-List)
 * [Database Schema]()
 * [Routes]()
 * [Sample State]()
