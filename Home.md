@@ -1,4 +1,4 @@
-Welcome to the Remember the Bacon wiki!
+Welcome to Remember the Bacon wiki!
 
 * [MVP List]()
 * [Database Schema]()
