@@ -14,7 +14,7 @@
   + Session
     + SessionForm
 
-[[/images/session_form.jpg|landing page]]
+[[/images/session_form.jpg|Session Form]]
 
 # Main Page
 
@@ -24,4 +24,4 @@
   + tasksContainer + tasksIndex
   + taskContainer + taskShow
 
-[[/images/main_page.jpg|landing page]]
+[[/images/main_page.jpg|Main Page]]
