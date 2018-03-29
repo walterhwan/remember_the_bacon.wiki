@@ -5,5 +5,5 @@
 * [MVP List](https://github.com/walterhwan/remember_the_bacon/wiki/MVP-List)
 * [Database Schema]()
 * [Routes]()
-* [Sample State]()
+* [Sample State](https://github.com/walterhwan/remember_the_bacon/wiki/Sample-State)
 * [Component Hierarchy with Wireframes](https://github.com/walterhwan/remember_the_bacon/wiki/Component-Hierarchy-with-Wireframes)
