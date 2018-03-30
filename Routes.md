@@ -1,4 +1,3 @@
-# Remember the Bacon Routes
 
 ## API Endpoints
 
@@ -35,10 +34,10 @@
 + `/login`
 + `/signup`
 + `/search` - search tasks
-+ `/lists/:listId/tasks` - current tasks of selected list
-+ `/lists/:listId/show` - list summary
 + `/lists` - list index
 + `/list/new` - add a new list
++ `/lists/:listId/show` - list summary
 + `/tasks/:taskId` - show task detail
 + `/tasks/new` - add a new task
++ `/lists/:listId/tasks` - current tasks of selected list
 <!-- + `/tasks/:taskId/edit` - edit a task -->
