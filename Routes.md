@@ -11,10 +11,10 @@
 
 #### `lists`
 + `GET /api/lists` - return all lists of current user
-+ `GET /api/lists/:listId` - return the list information
++ `GET /api/lists/:listId` - show list
 + `POST /api/list` - create a new list
 + `PATCH /api/list/:listId` - update list name
-+ `DELETE /api/list/:listId` - delete the list
++ `DELETE /api/list/:listId` - delete list
 
 #### `tasks`
 + `GET /api/tasks` - return all tasks of current user
@@ -38,6 +38,6 @@
 + `/list/new` - add a new list
 + `/lists/:listId/show` - list summary
 + `/tasks/:taskId` - show task detail
-+ `/tasks/new` - add a new task
+<!-- + `/tasks/new` - add a new task -->
 + `/lists/:listId/tasks` - current tasks of selected list
 <!-- + `/tasks/:taskId/edit` - edit a task -->
