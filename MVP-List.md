@@ -9,6 +9,7 @@ Remember the Milk MVP
   + User can edit list
   + User can delete list -->
 3. List summary (time, num tasks, num completed)
+
 4. Search
   <!-- + User can search for tasks
   + Adequate styling
