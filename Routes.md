@@ -38,6 +38,6 @@
 + `/list/new` - add a new list
 + `/lists/:listId/show` - list summary
 + `/tasks/:taskId` - show task detail
-<!-- + `/tasks/new` - add a new task -->
 + `/lists/:listId/tasks` - current tasks of selected list
+<!-- + `/tasks/new` - add a new task -->
 <!-- + `/tasks/:taskId/edit` - edit a task -->
