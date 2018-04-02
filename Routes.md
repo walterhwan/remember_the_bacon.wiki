@@ -2,7 +2,7 @@
 ## API Endpoints
 
 #### `users`
-+ `GET /api/users/:userId`
++ `GET /api/users/:user_id`
 + `POST /api/users` - sign up
 
 #### `session`
@@ -11,21 +11,21 @@
 
 #### `lists`
 + `GET /api/lists` - return all lists of current user
-+ `GET /api/lists/:listId` - show list
++ `GET /api/lists/:list_id` - show list
 + `POST /api/list` - create a new list
-+ `PATCH /api/list/:listId` - update list name
-+ `DELETE /api/list/:listId` - delete list
++ `PATCH /api/list/:list_id` - update list name
++ `DELETE /api/list/:list_id` - delete list
 
 #### `tasks`
 + `GET /api/tasks` - return all tasks of current user
-+ `GET /api/lists/:listId/tasks` - return all tasks of a list
-+ `GET /api/tasks/:taskId` - return the task information
++ `GET /api/lists/:list_id/tasks` - return all tasks of a list
++ `GET /api/tasks/:task_id` - return the task information
 + `POST /api/tasks` - create a new task
 + `PATCH /api/tasks` - update task name or reassign its listId
-+ `DELETE /api/tasks/:taskId` - delete the task
++ `DELETE /api/tasks/:task_id` - delete the task
 
 #### `search`
-+ `GET /api/search/?taskName=<taskNameToSearch>` - perform search and return matched tasks from all tasks
++ `GET /api/search/?task_name=<task_name_to_search>` - perform search and return matched tasks from all tasks
 
 ---
 

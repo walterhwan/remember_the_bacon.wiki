@@ -17,17 +17,23 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
+| `user_id`         | integer   | not null, indexed, foreign_key     |
 | `name`            | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
++ `user_id` references `user`
 
 `Task`
 
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `list_id`         | integer   | not null                  |
+| `list_id`         | integer   | not null, indexed, foreign_key    |
 | `description`     | string    | not null                  |
 | `due_date`        | date      |                           |
-| `estimate`        | time      |                           |
+| `estimate`        | integer   |                           |
 | `completed`       | boolean   | not null                  |
+
++ `list_id` references `list`
++ `estimate` will store minutes 
