@@ -1,5 +1,7 @@
 Remember the Milk MVP
 
+Remember the Bacon help you manages your daily tasks and let you organize your life better. You can put tasks into different lists, and even search through all of your tasks.
+
 #### 1. New account creation, login, and guest/demo login
   + User can login/logout/signup
   + Guest Demo login
