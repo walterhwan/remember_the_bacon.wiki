@@ -21,10 +21,10 @@
 + App
   + NavBar
     + Search
-  + listsContainer + listsIndex
+  + listContainer + listIndex
   + taskNav (two tabs)
     + taskForm
-    + tasksContainer + tasksIndex
-  + taskContainer + taskShow
+    + taskIndexContainer + taskIndex
+  + taskShowContainer + taskShow
 
 [[/images/main_page.jpg|Main Page]]
