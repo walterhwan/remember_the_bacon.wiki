@@ -21,7 +21,7 @@
 + App
   + NavBar
     + Search
-  + listContainer + listIndex
+  + listIndexContainer + listIndex
   + taskNav (two tabs)
     + taskForm
     + taskIndexContainer + taskIndex
