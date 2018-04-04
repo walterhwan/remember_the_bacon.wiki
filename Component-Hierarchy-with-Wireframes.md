@@ -1,8 +1,8 @@
 # Landing Page
 
 + App
-  + NavBar
-  + Sign Up Page
+  + LandingNavBar
+  + LandingMain
   + Footer
 
 [[/images/landing_page.jpg|landing page]]
