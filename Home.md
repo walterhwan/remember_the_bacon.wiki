@@ -1,6 +1,6 @@
 ## Welcome to Remember the Bacon wiki!
 
-[Remember the Bacon live!]()
+[Remember the Bacon live!](https://remember-the-bacon.herokuapp.com)
 
 * [MVP List](https://github.com/walterhwan/remember_the_bacon/wiki/MVP-List)
 * [Database Schema](https://github.com/walterhwan/remember_the_bacon/wiki/Database-Schema)
