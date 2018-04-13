@@ -28,7 +28,7 @@
     }
   },
   ui: {
-    loading: true
+    completed: false
   },
   errors: {
     session: ["Incorrect username or password"],

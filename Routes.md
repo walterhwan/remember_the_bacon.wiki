@@ -24,7 +24,7 @@
 + `PATCH /api/tasks` - update task name or reassign its listId
 + `DELETE /api/tasks/:task_id` - delete the task
 
-#### `search`
+#### `search tasks`
 + `GET /api/search/?task_name=<task_name_to_search>` - perform search and return matched tasks from all tasks
 
 ---
@@ -33,11 +33,12 @@
 + `/` - landing page
 + `/login`
 + `/signup`
-+ `/search` - search tasks
-+ `/lists` - list index
-+ `/list/new` - add a new list
-+ `/lists/:listId/show` - list summary
-+ `/tasks/:taskId` - show task detail
-+ `/lists/:listId/tasks` - current tasks of selected list
++ `/lists/:listId` - list show
+
+<!-- + `/search` - search tasks -->
+<!-- + `/list/new` - add a new list -->
+<!-- + `/lists/:listId/show` - list summary -->
+<!-- + `/tasks/:taskId` - show task detail
++ `/lists/:listId/tasks` - current tasks of selected list -->
 <!-- + `/tasks/new` - add a new task -->
 <!-- + `/tasks/:taskId/edit` - edit a task -->
