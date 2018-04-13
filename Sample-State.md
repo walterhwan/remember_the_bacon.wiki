@@ -37,7 +37,9 @@
     current_user: {
       id: 1099,
       username: "walterhwan",
-      imgUrl: "/app/assets/images/user/avatar",
+      email: "walter@gmail.com",
+      lastName: "wan",
+      firstName: "walter",
       listIds : [233, 21, 928]
     }
   }
